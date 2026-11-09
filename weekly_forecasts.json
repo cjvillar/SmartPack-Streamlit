@@ -4,151 +4,151 @@
         "longitude": -119.7785,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 70. West wind around 5 mph.",
-                "Temp": 70,
-                "Wind": "5",
-                "windDirection": "W",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 56. West northwest wind 5 to 10 mph.",
-                "Temp": 56,
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 82. North northwest wind 5 to 10 mph.",
+                "Temp": 82,
                 "Wind": "5 to 10",
-                "windDirection": "WNW",
+                "windDirection": "NNW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-03T06:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 67. North northwest wind 5 to 10 mph.",
+                "Temp": 67,
+                "Wind": "5 to 10",
+                "windDirection": "NNW",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-10T06:00:00-08:00",
                 "Time of Day": "Tuesday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 68. West northwest wind 10 to 30 mph, with gusts as high as 35 mph.",
-                "Temp": 68,
-                "Wind": "10 to 30",
-                "windDirection": "WNW",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 55. Northwest wind 15 to 25 mph, with gusts as high as 35 mph.",
-                "Temp": 55,
-                "Wind": "15 to 25",
-                "windDirection": "NW",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 73. Northwest wind 5 to 15 mph.",
-                "Temp": 73,
-                "Wind": "5 to 15",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 59.",
-                "Temp": 59,
+                "detailedForecast": "Sunny, with a high near 85. East northeast wind 5 to 10 mph.",
+                "Temp": 85,
                 "Wind": "5 to 10",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 78.",
-                "Temp": 78,
-                "Wind": "0 to 5",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 61.",
-                "Temp": 61,
-                "Wind": "0 to 5",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 79.",
-                "Temp": 79,
-                "Wind": "0 to 5",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Clear",
-                "detailedForecast": "Clear, with a low around 64.",
-                "Temp": 64,
-                "Wind": "0 to 5",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 83.",
-                "Temp": 83,
-                "Wind": "0 to 5",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 65.",
-                "Temp": 65,
-                "Wind": "0 to 5",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 83.",
-                "Temp": 83,
-                "Wind": "0 to 5",
                 "windDirection": "ENE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 64.",
-                "Temp": 64,
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 66. Northeast wind around 5 mph.",
+                "Temp": 66,
+                "Wind": "5",
+                "windDirection": "NE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 85. Southeast wind 0 to 5 mph.",
+                "Temp": 85,
+                "Wind": "0 to 5",
+                "windDirection": "SE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 60.",
+                "Temp": 60,
                 "Wind": "0",
                 "windDirection": "",
                 "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 74.",
+                "Temp": 74,
+                "Wind": "0 to 5",
+                "windDirection": "S",
+                "Rain": 9
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain after 10pm. Partly cloudy, with a low around 56.",
+                "Temp": 56,
+                "Wind": "0 to 5",
+                "windDirection": "SW",
+                "Rain": 25
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly sunny, with a high near 73.",
+                "Temp": 73,
+                "Wind": "5 to 10",
+                "windDirection": "WSW",
+                "Rain": 28
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Partly cloudy, with a low around 57.",
+                "Temp": 57,
+                "Wind": "10",
+                "windDirection": "WNW",
+                "Rain": 28
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Slight Chance Light Rain then Mostly Sunny",
+                "detailedForecast": "A slight chance of rain before 10am. Mostly sunny, with a high near 71.",
+                "Temp": 71,
+                "Wind": "10 to 15",
+                "windDirection": "WNW",
+                "Rain": 15
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain after 10pm. Partly cloudy, with a low around 55.",
+                "Temp": 55,
+                "Wind": "10 to 15",
+                "windDirection": "WNW",
+                "Rain": 25
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Partly sunny, with a high near 68.",
+                "Temp": 68,
+                "Wind": "10",
+                "windDirection": "WNW",
+                "Rain": 26
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 52.",
+                "Temp": 52,
+                "Wind": "10",
+                "windDirection": "WNW",
+                "Rain": 33
             }
         ],
         "recommended_gear": [
-            "\ud83e\udd7e Waterproof Hiking Boots",
-            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag",
+            "\u2614 Waterproof Rainfly",
             "\ud83c\udf92 Pack Rain Cover",
-            "\u2614 Waterproof Rainfly"
+            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag",
+            "\ud83e\udd7e Waterproof Hiking Boots"
         ],
         "warnings": []
     },
@@ -157,148 +157,151 @@
         "longitude": -116.933,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 81, with temperatures falling to around 77 in the afternoon. North northeast wind 1 to 7 mph.",
-                "Temp": 81,
-                "Wind": "1 to 7",
-                "windDirection": "NNE",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny. High near 87, with temperatures falling to around 81 in the afternoon. Northeast wind around 3 mph.",
+                "Temp": 87,
+                "Wind": "3",
+                "windDirection": "NE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-02T18:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
                 "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 61. North northeast wind around 3 mph.",
-                "Temp": 61,
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 62. North northeast wind around 3 mph.",
+                "Temp": 62,
                 "Wind": "3",
                 "windDirection": "NNE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-03T06:00:00-08:00",
+                "startTime": "2026-11-10T06:00:00-08:00",
                 "Time of Day": "Tuesday",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 83, with temperatures falling to around 78 in the afternoon. Southeast wind around 6 mph.",
-                "Temp": 83,
-                "Wind": "6",
-                "windDirection": "SE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 59. North wind 5 to 8 mph.",
-                "Temp": 59,
-                "Wind": "5 to 8",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 84. Northwest wind 5 to 9 mph.",
-                "Temp": 84,
-                "Wind": "5 to 9",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 61.",
-                "Temp": 61,
-                "Wind": "5 to 8",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 86.",
-                "Temp": 86,
-                "Wind": "2 to 8",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 62.",
-                "Temp": 62,
-                "Wind": "3 to 14",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 88.",
-                "Temp": 88,
-                "Wind": "3 to 14",
+                "detailedForecast": "Sunny. High near 89, with temperatures falling to around 83 in the afternoon. North northwest wind 1 to 5 mph.",
+                "Temp": 89,
+                "Wind": "1 to 5",
                 "windDirection": "NNW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 64.",
-                "Temp": 64,
-                "Wind": "9 to 20",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 89.",
-                "Temp": 89,
-                "Wind": "1 to 14",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 64.",
-                "Temp": 64,
+                "detailedForecast": "Mostly clear, with a low around 62. North northeast wind 2 to 6 mph.",
+                "Temp": 62,
                 "Wind": "2 to 6",
                 "windDirection": "NNE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 88.",
-                "Temp": 88,
-                "Wind": "1 to 5",
+                "detailedForecast": "Sunny, with a high near 89. Northwest wind 2 to 6 mph.",
+                "Temp": 89,
+                "Wind": "2 to 6",
                 "windDirection": "NW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 61.",
+                "Temp": 61,
+                "Wind": "3",
+                "windDirection": "NNE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 88.",
+                "Temp": 88,
+                "Wind": "3",
+                "windDirection": "WNW",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
                 "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 64.",
-                "Temp": 64,
+                "detailedForecast": "Partly cloudy, with a low around 62.",
+                "Temp": 62,
                 "Wind": "3",
                 "windDirection": "E",
                 "Rain": 0
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 85.",
+                "Temp": 85,
+                "Wind": "2 to 23",
+                "windDirection": "SE",
+                "Rain": 8
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 60.",
+                "Temp": 60,
+                "Wind": "5 to 30",
+                "windDirection": "ESE",
+                "Rain": 9
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 83.",
+                "Temp": 83,
+                "Wind": "5",
+                "windDirection": "SE",
+                "Rain": 9
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 61.",
+                "Temp": 61,
+                "Wind": "6",
+                "windDirection": "ESE",
+                "Rain": 5
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 82.",
+                "Temp": 82,
+                "Wind": "5 to 8",
+                "windDirection": "S",
+                "Rain": 12
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Partly Cloudy then Slight Chance Rain Showers",
+                "detailedForecast": "A slight chance of rain showers after 4am. Partly cloudy, with a low around 60.",
+                "Temp": 60,
+                "Wind": "5 to 10",
+                "windDirection": "SE",
+                "Rain": 22
             }
         ],
         "recommended_gear": [
-            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag"
+            "\u2614 Waterproof Rainfly",
+            "\ud83c\udf92 Pack Rain Cover",
+            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag",
+            "\ud83e\udd7e Waterproof Hiking Boots"
         ],
         "warnings": []
     },
@@ -307,148 +310,151 @@
         "longitude": -115.901,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 66, with temperatures falling to around 62 in the afternoon. North wind 5 to 15 mph, with gusts as high as 25 mph.",
-                "Temp": 66,
-                "Wind": "5 to 15",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 51. West northwest wind 0 to 5 mph.",
-                "Temp": 51,
+                "detailedForecast": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. East wind 0 to 5 mph.",
+                "Temp": 74,
                 "Wind": "0 to 5",
-                "windDirection": "WNW",
+                "windDirection": "E",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-03T06:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 56. West wind around 0 mph.",
+                "Temp": 56,
+                "Wind": "0",
+                "windDirection": "",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-10T06:00:00-08:00",
                 "Time of Day": "Tuesday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 69, with temperatures falling to around 64 in the afternoon. South wind 0 to 5 mph.",
-                "Temp": 69,
+                "detailedForecast": "Sunny. High near 74, with temperatures falling to around 69 in the afternoon. North wind 0 to 5 mph.",
+                "Temp": 74,
                 "Wind": "0 to 5",
-                "windDirection": "S",
+                "windDirection": "N",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-03T18:00:00-08:00",
+                "startTime": "2026-11-10T18:00:00-08:00",
                 "Time of Day": "Tuesday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 51. West northwest wind around 5 mph.",
-                "Temp": 51,
-                "Wind": "5",
-                "windDirection": "WNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 67. North northwest wind 10 to 15 mph, with gusts as high as 20 mph.",
-                "Temp": 67,
-                "Wind": "10 to 15",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 53. North northwest wind 5 to 10 mph.",
-                "Temp": 53,
+                "detailedForecast": "Mostly clear, with a low around 57. Northwest wind 5 to 10 mph.",
+                "Temp": 57,
                 "Wind": "5 to 10",
-                "windDirection": "NNW",
+                "windDirection": "NW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T06:00:00-08:00",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 74. North wind 5 to 10 mph.",
+                "Temp": 74,
+                "Wind": "5 to 10",
+                "windDirection": "N",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 56. North northwest wind around 0 mph.",
+                "Temp": 56,
+                "Wind": "0",
+                "windDirection": "",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
                 "Time of Day": "Thursday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 68. North wind 5 to 10 mph.",
-                "Temp": 68,
-                "Wind": "5 to 10",
-                "windDirection": "N",
+                "detailedForecast": "Sunny, with a high near 73. East wind 0 to 5 mph.",
+                "Temp": 73,
+                "Wind": "0 to 5",
+                "windDirection": "E",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T18:00:00-08:00",
+                "startTime": "2026-11-12T18:00:00-08:00",
                 "Time of Day": "Thursday Night",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 54. North northwest wind 5 to 15 mph, with gusts as high as 30 mph.",
-                "Temp": 54,
-                "Wind": "5 to 15",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 70. North northwest wind 15 to 20 mph, with gusts as high as 30 mph.",
-                "Temp": 70,
-                "Wind": "15 to 20",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Clear",
-                "detailedForecast": "Clear, with a low around 55. North northwest wind 15 to 25 mph, with gusts as high as 40 mph.",
+                "detailedForecast": "Mostly clear, with a low around 55. West wind 0 to 5 mph.",
                 "Temp": 55,
-                "Wind": "15 to 25",
-                "windDirection": "NNW",
+                "Wind": "0 to 5",
+                "windDirection": "W",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-07T06:00:00-08:00",
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 68. Southeast wind 0 to 10 mph.",
+                "Temp": 68,
+                "Wind": "0 to 10",
+                "windDirection": "SE",
+                "Rain": 2
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 53. West southwest wind around 5 mph.",
+                "Temp": 53,
+                "Wind": "5",
+                "windDirection": "WSW",
+                "Rain": 6
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
                 "Time of Day": "Saturday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 71. North wind 10 to 20 mph, with gusts as high as 30 mph.",
-                "Temp": 71,
-                "Wind": "10 to 20",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Clear",
-                "detailedForecast": "Clear, with a low around 56. North northwest wind 5 to 10 mph.",
-                "Temp": 56,
+                "detailedForecast": "Sunny, with a high near 67. Southwest wind 5 to 10 mph.",
+                "Temp": 67,
                 "Wind": "5 to 10",
-                "windDirection": "NNW",
-                "Rain": 0
+                "windDirection": "SW",
+                "Rain": 3
             },
             {
-                "startTime": "2026-11-08T06:00:00-08:00",
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 52. Southwest wind 0 to 5 mph.",
+                "Temp": 52,
+                "Wind": "0 to 5",
+                "windDirection": "SW",
+                "Rain": 1
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
                 "Time of Day": "Sunday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 71. Northeast wind around 5 mph.",
-                "Temp": 71,
-                "Wind": "5",
-                "windDirection": "NE",
-                "Rain": 0
+                "detailedForecast": "Sunny, with a high near 66. South southwest wind 0 to 10 mph.",
+                "Temp": 66,
+                "Wind": "0 to 10",
+                "windDirection": "SSW",
+                "Rain": 3
             },
             {
-                "startTime": "2026-11-08T18:00:00-08:00",
+                "startTime": "2026-11-15T18:00:00-08:00",
                 "Time of Day": "Sunday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 56. North wind 0 to 5 mph.",
-                "Temp": 56,
-                "Wind": "0 to 5",
-                "windDirection": "N",
-                "Rain": 0
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 51. Southwest wind 5 to 10 mph.",
+                "Temp": 51,
+                "Wind": "5 to 10",
+                "windDirection": "SW",
+                "Rain": 8
             }
         ],
         "recommended_gear": [
-            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag"
+            "\u2614 Waterproof Rainfly",
+            "\ud83c\udf92 Pack Rain Cover",
+            "\ud83c\udfde\ufe0f 40\u00b0F+ Summer Sleeping Bag",
+            "\ud83e\udd7e Waterproof Hiking Boots"
         ],
         "warnings": []
     },
@@ -457,153 +463,153 @@
         "longitude": -121.4208,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy. High near 48, with temperatures falling to around 43 in the afternoon. Wind around 0 mph.",
-                "Temp": 48,
-                "Wind": "0",
-                "windDirection": "",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 31. South wind 0 to 14 mph, with gusts as high as 30 mph. Little or no snow accumulation expected.",
-                "Temp": 31,
-                "Wind": "0 to 14",
-                "windDirection": "S",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-03T06:00:00-08:00",
-                "Time of Day": "Tuesday",
-                "shortForecast": "Light Snow",
-                "detailedForecast": "Snow between 8am and 4pm, then areas of fog and a slight chance of snow. Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. South wind 0 to 13 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
-                "Temp": 38,
-                "Wind": "0 to 13",
-                "windDirection": "S",
-                "Rain": 89
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Areas Of Fog then Widespread Frost",
-                "detailedForecast": "Areas of fog before 10pm, then widespread frost and areas of fog. Mostly cloudy, with a low around 28. East northeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible.",
-                "Temp": 28,
-                "Wind": "2",
-                "windDirection": "ENE",
-                "Rain": 6
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Areas Of Fog then Mostly Sunny",
-                "detailedForecast": "Widespread frost before 10am, then areas of fog and patchy frost between 10am and 11am. Mostly sunny, with a high near 45. East northeast wind 0 to 3 mph.",
-                "Temp": 45,
-                "Wind": "0 to 3",
-                "windDirection": "ENE",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Widespread Frost",
-                "detailedForecast": "Widespread frost after 7pm. Partly cloudy, with a low around 32.",
-                "Temp": 32,
-                "Wind": "0 to 3",
-                "windDirection": "NE",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
-                "shortForecast": "Widespread Frost then Sunny",
-                "detailedForecast": "Widespread frost before 8am. Sunny, with a high near 49.",
-                "Temp": 49,
-                "Wind": "0 to 5",
-                "windDirection": "NE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 35.",
-                "Temp": 35,
-                "Wind": "0 to 6",
-                "windDirection": "ENE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 53.",
-                "Temp": 53,
-                "Wind": "0 to 6",
-                "windDirection": "NE",
-                "Rain": 0
+                "detailedForecast": "Mostly sunny. High near 48, with temperatures falling to around 43 in the afternoon. Southwest wind 2 to 9 mph, with gusts as high as 22 mph.",
+                "Temp": 48,
+                "Wind": "2 to 9",
+                "windDirection": "SW",
+                "Rain": 1
             },
             {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 36.",
-                "Temp": 36,
-                "Wind": "0 to 13",
-                "windDirection": "ENE",
-                "Rain": 0
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Areas Of Frost",
+                "detailedForecast": "Areas of frost after 8pm. Mostly clear. Low around 33, with temperatures rising to around 35 overnight. South southwest wind around 3 mph.",
+                "Temp": 33,
+                "Wind": "3",
+                "windDirection": "SSW",
+                "Rain": 1
             },
             {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 56.",
+                "startTime": "2026-11-10T06:00:00-08:00",
+                "Time of Day": "Tuesday",
+                "shortForecast": "Widespread Frost then Sunny",
+                "detailedForecast": "Widespread frost before 8am. Sunny. High near 56, with temperatures falling to around 50 in the afternoon. South southeast wind around 2 mph.",
                 "Temp": 56,
-                "Wind": "0 to 13",
-                "windDirection": "SE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 38.",
-                "Temp": 38,
-                "Wind": "0 to 8",
+                "Wind": "2",
                 "windDirection": "SSE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 53.",
-                "Temp": 53,
-                "Wind": "1 to 8",
-                "windDirection": "S",
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 38. Southeast wind 0 to 6 mph.",
+                "Temp": 38,
+                "Wind": "0 to 6",
+                "windDirection": "SE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 37.",
-                "Temp": 37,
-                "Wind": "1 to 9",
-                "windDirection": "SSW",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 55. South southeast wind 3 to 7 mph, with gusts as high as 18 mph.",
+                "Temp": 55,
+                "Wind": "3 to 7",
+                "windDirection": "SSE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 36.",
+                "Temp": 36,
+                "Wind": "3 to 12",
+                "windDirection": "SSE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 50.",
+                "Temp": 50,
+                "Wind": "8 to 14",
+                "windDirection": "SSE",
                 "Rain": 3
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Partly Cloudy then Chance Light Snow",
+                "detailedForecast": "A chance of snow after 4am. Partly cloudy, with a low around 34. Little or no snow accumulation expected.",
+                "Temp": 34,
+                "Wind": "8 to 29",
+                "windDirection": "S",
+                "Rain": 41
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Light Snow Likely",
+                "detailedForecast": "Snow likely before 1pm, then rain and snow. Mostly cloudy, with a high near 39. New snow accumulation of less than one inch possible.",
+                "Temp": 39,
+                "Wind": "15 to 29",
+                "windDirection": "S",
+                "Rain": 75
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Rain And Snow",
+                "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 31. New snow accumulation of less than one inch possible.",
+                "Temp": 31,
+                "Wind": "15 to 26",
+                "windDirection": "SSW",
+                "Rain": 75
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow before 1pm, then rain and snow likely. Mostly cloudy, with a high near 37. Little or no snow accumulation expected.",
+                "Temp": 37,
+                "Wind": "10 to 25",
+                "windDirection": "SSW",
+                "Rain": 60
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Rain And Snow",
+                "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 29. New snow accumulation of 2 to 4 inches possible.",
+                "Temp": 29,
+                "Wind": "10 to 28",
+                "windDirection": "SSW",
+                "Rain": 89
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Rain And Snow",
+                "detailedForecast": "Rain and snow. Cloudy, with a high near 33. New snow accumulation of 6 to 10 inches possible.",
+                "Temp": 33,
+                "Wind": "3 to 28",
+                "windDirection": "SSW",
+                "Rain": 89
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Snow Likely",
+                "detailedForecast": "Snow likely. Mostly cloudy, with a low around 23. New snow accumulation of 4 to 8 inches possible.",
+                "Temp": 23,
+                "Wind": "3 to 9",
+                "windDirection": "SSW",
+                "Rain": 72
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83d\udd25 Sleeping Pad with R-value > 4",
             "\ud83e\udde4 Insulated Gloves & Beanie",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag"
+            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": [
             "Freezing conditions expected! Bring extra fuel.",
@@ -615,152 +621,152 @@
         "longitude": -121.182,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny. High near 70, with temperatures falling to around 66 in the afternoon. South wind 0 to 5 mph.",
-                "Temp": 70,
-                "Wind": "0 to 5",
-                "windDirection": "S",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy. Low around 44, with temperatures rising to around 46 overnight. West northwest wind around 3 mph.",
-                "Temp": 44,
-                "Wind": "3",
-                "windDirection": "WNW",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-03T06:00:00-08:00",
-                "Time of Day": "Tuesday",
-                "shortForecast": "Patchy Fog then Mostly Sunny",
-                "detailedForecast": "Patchy fog between 7am and 8am. Mostly sunny. High near 68, with temperatures falling to around 63 in the afternoon. South southwest wind 1 to 7 mph.",
-                "Temp": 68,
-                "Wind": "1 to 7",
-                "windDirection": "SSW",
-                "Rain": 9
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Partly Cloudy then Patchy Fog",
-                "detailedForecast": "Patchy fog between 2am and 4am. Partly cloudy, with a low around 43. North northwest wind around 3 mph.",
-                "Temp": 43,
-                "Wind": "3",
-                "windDirection": "NNW",
-                "Rain": 3
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Patchy Fog then Mostly Sunny",
-                "detailedForecast": "Patchy fog between 7am and 8am. Mostly sunny, with a high near 70. North wind 2 to 8 mph.",
-                "Temp": 70,
-                "Wind": "2 to 8",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 44.",
-                "Temp": 44,
-                "Wind": "2 to 8",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 74.",
-                "Temp": 74,
-                "Wind": "2 to 8",
+                "detailedForecast": "Sunny. High near 81, with temperatures falling to around 75 in the afternoon. North northwest wind around 7 mph.",
+                "Temp": 81,
+                "Wind": "7",
+                "windDirection": "NNW",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 48. North wind around 3 mph.",
+                "Temp": 48,
+                "Wind": "3",
                 "windDirection": "N",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 44.",
-                "Temp": 44,
+                "startTime": "2026-11-10T06:00:00-08:00",
+                "Time of Day": "Tuesday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny. High near 81, with temperatures falling to around 75 in the afternoon. North northeast wind 2 to 7 mph.",
+                "Temp": 81,
                 "Wind": "2 to 7",
                 "windDirection": "NNE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 77.",
-                "Temp": 77,
-                "Wind": "2 to 8",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 47.",
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 47. Northeast wind around 3 mph.",
                 "Temp": 47,
-                "Wind": "1 to 6",
+                "Wind": "3",
                 "windDirection": "NE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 81.",
-                "Temp": 81,
-                "Wind": "1 to 6",
-                "windDirection": "ESE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 50.",
-                "Temp": 50,
-                "Wind": "2",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 82.",
-                "Temp": 82,
-                "Wind": "1 to 5",
+                "detailedForecast": "Sunny, with a high near 83. Southeast wind 2 to 7 mph.",
+                "Temp": 83,
+                "Wind": "2 to 7",
                 "windDirection": "SE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 50.",
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 50.",
                 "Temp": 50,
-                "Wind": "2",
-                "windDirection": "NE",
+                "Wind": "1 to 7",
+                "windDirection": "SE",
                 "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 77.",
+                "Temp": 77,
+                "Wind": "6 to 14",
+                "windDirection": "SSE",
+                "Rain": 3
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 47.",
+                "Temp": 47,
+                "Wind": "3 to 9",
+                "windDirection": "SSE",
+                "Rain": 6
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain after 10am. Partly sunny, with a high near 71.",
+                "Temp": 71,
+                "Wind": "3 to 12",
+                "windDirection": "S",
+                "Rain": 42
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain before 4am, then patchy fog. Mostly cloudy, with a low around 46.",
+                "Temp": 46,
+                "Wind": "2 to 8",
+                "windDirection": "W",
+                "Rain": 42
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Patchy Fog then Slight Chance Light Rain",
+                "detailedForecast": "Patchy fog before 9am, then a slight chance of rain. Mostly sunny, with a high near 69.",
+                "Temp": 69,
+                "Wind": "1 to 7",
+                "windDirection": "W",
+                "Rain": 15
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 45.",
+                "Temp": 45,
+                "Wind": "3 to 7",
+                "windDirection": "SW",
+                "Rain": 27
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly cloudy, with a high near 64.",
+                "Temp": 64,
+                "Wind": "3 to 9",
+                "windDirection": "SSW",
+                "Rain": 50
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 41.",
+                "Temp": 41,
+                "Wind": "5 to 8",
+                "windDirection": "NW",
+                "Rain": 50
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83e\udde5 Puffy Down Jacket",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\ud83d\udecc 20\u00b0F Rated Sleeping Bag"
+            "\ud83d\udecc 20\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": []
     },
@@ -769,152 +775,152 @@
         "longitude": -124.0046,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Cloudy",
-                "detailedForecast": "Cloudy. High near 60, with temperatures falling to around 54 in the afternoon. South wind 1 to 5 mph.",
-                "Temp": 60,
-                "Wind": "1 to 5",
+                "shortForecast": "Rain Showers",
+                "detailedForecast": "Rain showers. Mostly cloudy, with a high near 61. South wind around 9 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+                "Temp": 61,
+                "Wind": "9",
                 "windDirection": "S",
-                "Rain": 2
+                "Rain": 86
             },
             {
-                "startTime": "2026-11-02T18:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
                 "Time of Day": "Tonight",
-                "shortForecast": "Light Rain Likely",
-                "detailedForecast": "Rain likely after 10pm. Mostly cloudy, with a low around 49. East southeast wind 1 to 7 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-                "Temp": 49,
-                "Wind": "1 to 7",
-                "windDirection": "ESE",
-                "Rain": 60
-            },
-            {
-                "startTime": "2026-11-03T06:00:00-08:00",
-                "Time of Day": "Tuesday",
-                "shortForecast": "Light Rain Likely",
-                "detailedForecast": "Rain likely before 4pm. Mostly cloudy, with a high near 56. East southeast wind 3 to 8 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
+                "shortForecast": "Chance Rain Showers then Mostly Cloudy",
+                "detailedForecast": "A chance of rain showers before 7pm. Mostly cloudy, with a low around 56. South southeast wind 5 to 8 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
                 "Temp": 56,
-                "Wind": "3 to 8",
-                "windDirection": "ESE",
-                "Rain": 60
+                "Wind": "5 to 8",
+                "windDirection": "SSE",
+                "Rain": 48
             },
             {
-                "startTime": "2026-11-03T18:00:00-08:00",
+                "startTime": "2026-11-10T06:00:00-08:00",
+                "Time of Day": "Tuesday",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny. High near 68, with temperatures falling to around 61 in the afternoon. South southeast wind 2 to 6 mph.",
+                "Temp": 68,
+                "Wind": "2 to 6",
+                "windDirection": "SSE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-10T18:00:00-08:00",
                 "Time of Day": "Tuesday Night",
                 "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 46. East wind around 5 mph.",
-                "Temp": 46,
+                "detailedForecast": "Mostly cloudy, with a low around 53. South southeast wind around 5 mph.",
+                "Temp": 53,
                 "Wind": "5",
-                "windDirection": "E",
-                "Rain": 8
+                "windDirection": "SSE",
+                "Rain": 0
             },
             {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Mostly Sunny then Slight Chance Light Rain",
-                "detailedForecast": "A slight chance of rain after 4pm. Mostly sunny, with a high near 58. South wind 1 to 5 mph. Chance of precipitation is 20%.",
-                "Temp": 58,
-                "Wind": "1 to 5",
-                "windDirection": "S",
-                "Rain": 22
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain before 4am. Mostly cloudy, with a low around 47. East southeast wind around 5 mph. Chance of precipitation is 30%.",
-                "Temp": 47,
-                "Wind": "5",
-                "windDirection": "ESE",
-                "Rain": 26
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 59.",
-                "Temp": 59,
-                "Wind": "1 to 6",
-                "windDirection": "NE",
-                "Rain": 7
-            },
-            {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
-                "detailedForecast": "A slight chance of rain after 4am. Mostly cloudy, with a low around 47.",
-                "Temp": 47,
+                "detailedForecast": "Mostly sunny, with a high near 69. South wind around 5 mph.",
+                "Temp": 69,
                 "Wind": "5",
-                "windDirection": "NE",
-                "Rain": 15
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Slight Chance Light Rain then Partly Sunny",
-                "detailedForecast": "A slight chance of rain before 10am. Partly sunny, with a high near 61.",
-                "Temp": 61,
-                "Wind": "1 to 6",
-                "windDirection": "NNE",
-                "Rain": 15
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 48.",
-                "Temp": 48,
-                "Wind": "2 to 7",
-                "windDirection": "ENE",
+                "windDirection": "S",
                 "Rain": 1
             },
             {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 66.",
-                "Temp": 66,
-                "Wind": "2 to 8",
-                "windDirection": "SSE",
-                "Rain": 14
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Slight Chance Light Rain",
-                "detailedForecast": "A slight chance of rain after 10pm. Mostly cloudy, with a low around 50.",
-                "Temp": 50,
-                "Wind": "5",
-                "windDirection": "SSE",
-                "Rain": 23
-            },
-            {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Slight Chance Light Rain then Mostly Cloudy",
-                "detailedForecast": "A slight chance of rain before 10am. Mostly cloudy, with a high near 62.",
-                "Temp": 62,
-                "Wind": "1 to 5",
-                "windDirection": "ESE",
-                "Rain": 23
-            },
-            {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
                 "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 52.",
+                "detailedForecast": "Mostly cloudy, with a low around 52. South southeast wind 1 to 5 mph. New rainfall amounts less than a tenth of an inch possible.",
                 "Temp": 52,
-                "Wind": "2",
-                "windDirection": "NW",
-                "Rain": 9
+                "Wind": "1 to 5",
+                "windDirection": "SSE",
+                "Rain": 8
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Partly Sunny then Slight Chance Light Rain",
+                "detailedForecast": "A slight chance of rain after 4pm. Partly sunny, with a high near 65. New rainfall amounts less than a tenth of an inch possible.",
+                "Temp": 65,
+                "Wind": "5",
+                "windDirection": "S",
+                "Rain": 17
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 52.",
+                "Temp": 52,
+                "Wind": "5 to 15",
+                "windDirection": "S",
+                "Rain": 40
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Light Rain Likely",
+                "detailedForecast": "Rain likely. Mostly cloudy, with a high near 59.",
+                "Temp": 59,
+                "Wind": "13 to 16",
+                "windDirection": "S",
+                "Rain": 58
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Light Rain Likely",
+                "detailedForecast": "Rain likely. Mostly cloudy, with a low around 52.",
+                "Temp": 52,
+                "Wind": "15",
+                "windDirection": "S",
+                "Rain": 58
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Rain",
+                "detailedForecast": "Rain. Mostly cloudy, with a high near 57.",
+                "Temp": 57,
+                "Wind": "14 to 17",
+                "windDirection": "SSE",
+                "Rain": 91
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Rain",
+                "detailedForecast": "Rain. Cloudy, with a low around 43.",
+                "Temp": 43,
+                "Wind": "8 to 14",
+                "windDirection": "S",
+                "Rain": 92
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Light Rain",
+                "detailedForecast": "Rain. Mostly cloudy, with a high near 49.",
+                "Temp": 49,
+                "Wind": "5 to 9",
+                "windDirection": "S",
+                "Rain": 88
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Light Rain Likely",
+                "detailedForecast": "Rain likely. Mostly cloudy, with a low around 39.",
+                "Temp": 39,
+                "Wind": "6",
+                "windDirection": "SE",
+                "Rain": 55
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83e\udde5 Puffy Down Jacket",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\ud83d\udecc 20\u00b0F Rated Sleeping Bag"
+            "\ud83d\udecc 20\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": [
             "Heavy rain forecast. Ensure tent footprint is tucked under tent."
@@ -925,156 +931,157 @@
         "longitude": -118.5658,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 37, with temperatures falling to around 35 in the afternoon. Wind chill values as low as 32. West wind 0 to 5 mph.",
-                "Temp": 37,
-                "Wind": "0 to 5",
-                "windDirection": "W",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. Wind chill values as low as 28. Southwest wind 0 to 5 mph.",
-                "Temp": 31,
-                "Wind": "0 to 5",
-                "windDirection": "SW",
-                "Rain": 1
-            },
-            {
-                "startTime": "2026-11-03T06:00:00-08:00",
-                "Time of Day": "Tuesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 35, with temperatures falling to around 28 in the afternoon. Wind chill values as low as 21. West southwest wind 5 to 10 mph.",
-                "Temp": 35,
+                "detailedForecast": "Mostly sunny. High near 44, with temperatures falling to around 39 in the afternoon. West northwest wind 5 to 10 mph.",
+                "Temp": 44,
                 "Wind": "5 to 10",
-                "windDirection": "WSW",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 21. Wind chill values as low as 10. North northwest wind 5 to 15 mph.",
-                "Temp": 21,
-                "Wind": "5 to 15",
-                "windDirection": "NNW",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 34. West northwest wind 0 to 15 mph.",
-                "Temp": 34,
-                "Wind": "0 to 15",
                 "windDirection": "WNW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 26. East northeast wind 0 to 10 mph.",
-                "Temp": 26,
-                "Wind": "0 to 10",
-                "windDirection": "ENE",
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy. Low around 33, with temperatures rising to around 37 overnight. Wind chill values as low as 29. North wind 5 to 10 mph.",
+                "Temp": 33,
+                "Wind": "5 to 10",
+                "windDirection": "N",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
+                "startTime": "2026-11-10T06:00:00-08:00",
+                "Time of Day": "Tuesday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 36. North northwest wind 0 to 10 mph.",
-                "Temp": 36,
-                "Wind": "0 to 10",
-                "windDirection": "NNW",
+                "detailedForecast": "Sunny. High near 45, with temperatures falling to around 40 in the afternoon. Wind chill values as low as 24. North wind 5 to 15 mph.",
+                "Temp": 45,
+                "Wind": "5 to 15",
+                "windDirection": "N",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 27. Northeast wind 0 to 20 mph.",
-                "Temp": 27,
-                "Wind": "0 to 20",
+                "detailedForecast": "Mostly clear, with a low around 34. Wind chill values as low as 29. Northeast wind 5 to 15 mph.",
+                "Temp": 34,
+                "Wind": "5 to 15",
                 "windDirection": "NE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 39. West northwest wind 0 to 20 mph.",
-                "Temp": 39,
-                "Wind": "0 to 20",
-                "windDirection": "WNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 31. North northeast wind 0 to 25 mph.",
-                "Temp": 31,
-                "Wind": "0 to 25",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 43. Northwest wind 0 to 20 mph.",
-                "Temp": 43,
-                "Wind": "0 to 20",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 34. North northwest wind 0 to 10 mph.",
-                "Temp": 34,
-                "Wind": "0 to 10",
+                "detailedForecast": "Sunny, with a high near 46. North northwest wind 5 to 15 mph.",
+                "Temp": 46,
+                "Wind": "5 to 15",
                 "windDirection": "NNW",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 43. North northwest wind 0 to 10 mph.",
-                "Temp": 43,
-                "Wind": "0 to 10",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 34. North wind 0 to 5 mph.",
-                "Temp": 34,
-                "Wind": "0 to 5",
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 33. North wind 5 to 15 mph.",
+                "Temp": 33,
+                "Wind": "5 to 15",
                 "windDirection": "N",
                 "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 41. Northwest wind 5 to 15 mph.",
+                "Temp": 41,
+                "Wind": "5 to 15",
+                "windDirection": "NW",
+                "Rain": 4
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 28. North northeast wind 5 to 20 mph.",
+                "Temp": 28,
+                "Wind": "5 to 20",
+                "windDirection": "NNE",
+                "Rain": 4
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Mostly Sunny then Chance Light Snow",
+                "detailedForecast": "A chance of snow after 4pm. Mostly sunny, with a high near 35. West northwest wind 5 to 20 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 3 inches possible.",
+                "Temp": 35,
+                "Wind": "5 to 20",
+                "windDirection": "WNW",
+                "Rain": 36
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Northwest wind 5 to 15 mph. Chance of precipitation is 40%. New snow accumulation of 3 to 5 inches possible.",
+                "Temp": 26,
+                "Wind": "5 to 15",
+                "windDirection": "NW",
+                "Rain": 36
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Slight Chance Light Snow then Mostly Sunny",
+                "detailedForecast": "A slight chance of snow before 10am. Mostly sunny, with a high near 35. West northwest wind 5 to 15 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+                "Temp": 35,
+                "Wind": "5 to 15",
+                "windDirection": "WNW",
+                "Rain": 18
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Partly Cloudy then Slight Chance Light Snow",
+                "detailedForecast": "A slight chance of snow after 4am. Partly cloudy, with a low around 26. West southwest wind 0 to 10 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+                "Temp": 26,
+                "Wind": "0 to 10",
+                "windDirection": "WSW",
+                "Rain": 18
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Partly sunny, with a high near 33. West southwest wind 5 to 10 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 3 inches possible.",
+                "Temp": 33,
+                "Wind": "5 to 10",
+                "windDirection": "WSW",
+                "Rain": 43
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 23. West wind 5 to 15 mph. Chance of precipitation is 50%. New snow accumulation of 3 to 5 inches possible.",
+                "Temp": 23,
+                "Wind": "5 to 15",
+                "windDirection": "W",
+                "Rain": 54
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83d\udd25 Sleeping Pad with R-value > 4",
             "\ud83e\udde4 Insulated Gloves & Beanie",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag"
+            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": [
-            "Freezing conditions expected! Bring extra fuel."
+            "Freezing conditions expected! Bring extra fuel.",
+            "Heavy rain forecast. Ensure tent footprint is tucked under tent."
         ]
     },
     "Kings Canyon National Park": {
@@ -1082,156 +1089,157 @@
         "longitude": -118.5551,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 33 in the afternoon. Southwest wind 0 to 5 mph.",
-                "Temp": 39,
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": "Partly sunny. High near 44, with temperatures falling to around 36 in the afternoon. West southwest wind 0 to 5 mph.",
+                "Temp": 44,
                 "Wind": "0 to 5",
-                "windDirection": "SW",
-                "Rain": 1
+                "windDirection": "WSW",
+                "Rain": 0
             },
             {
-                "startTime": "2026-11-02T18:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
                 "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 29. Wind chill values as low as 24. Southwest wind 0 to 5 mph.",
-                "Temp": 29,
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 30. Wind chill values as low as 26. Northwest wind 0 to 5 mph.",
+                "Temp": 30,
                 "Wind": "0 to 5",
-                "windDirection": "SW",
-                "Rain": 1
+                "windDirection": "NW",
+                "Rain": 0
             },
             {
-                "startTime": "2026-11-03T06:00:00-08:00",
+                "startTime": "2026-11-10T06:00:00-08:00",
                 "Time of Day": "Tuesday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 37, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 19. West southwest wind 5 to 15 mph.",
-                "Temp": 37,
-                "Wind": "5 to 15",
-                "windDirection": "WSW",
-                "Rain": 6
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 19. Wind chill values as low as 11. Northwest wind 5 to 10 mph.",
-                "Temp": 19,
-                "Wind": "5 to 10",
-                "windDirection": "NW",
-                "Rain": 6
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 36. Northwest wind 0 to 5 mph.",
-                "Temp": 36,
-                "Wind": "0 to 5",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-04T18:00:00-08:00",
-                "Time of Day": "Wednesday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 23. North northwest wind 0 to 5 mph.",
-                "Temp": 23,
-                "Wind": "0 to 5",
-                "windDirection": "NNW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T06:00:00-08:00",
-                "Time of Day": "Thursday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 38. North northeast wind 0 to 5 mph.",
-                "Temp": 38,
-                "Wind": "0 to 5",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-05T18:00:00-08:00",
-                "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 25. Northeast wind 0 to 5 mph.",
-                "Temp": 25,
+                "detailedForecast": "Sunny. High near 45, with temperatures falling to around 39 in the afternoon. Wind chill values as low as 24. Northeast wind 0 to 5 mph.",
+                "Temp": 45,
                 "Wind": "0 to 5",
                 "windDirection": "NE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 30. Wind chill values as low as 26. Northeast wind 0 to 5 mph.",
+                "Temp": 30,
+                "Wind": "0 to 5",
+                "windDirection": "NE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 40. North northeast wind 0 to 5 mph.",
-                "Temp": 40,
-                "Wind": "0 to 5",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 29. North northeast wind 0 to 10 mph.",
-                "Temp": 29,
-                "Wind": "0 to 10",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 44. Northwest wind 0 to 5 mph.",
-                "Temp": 44,
-                "Wind": "0 to 5",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 31. Northwest wind 0 to 5 mph.",
-                "Temp": 31,
-                "Wind": "0 to 5",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 44. Northwest wind 0 to 5 mph.",
-                "Temp": 44,
-                "Wind": "0 to 5",
-                "windDirection": "NW",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 31. North northwest wind 0 to 5 mph.",
-                "Temp": 31,
+                "detailedForecast": "Sunny, with a high near 46. North northwest wind 0 to 5 mph.",
+                "Temp": 46,
                 "Wind": "0 to 5",
                 "windDirection": "NNW",
                 "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T18:00:00-08:00",
+                "Time of Day": "Wednesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 29. North northwest wind 0 to 5 mph.",
+                "Temp": 29,
+                "Wind": "0 to 5",
+                "windDirection": "NNW",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-12T06:00:00-08:00",
+                "Time of Day": "Thursday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 41. North northwest wind around 5 mph.",
+                "Temp": 41,
+                "Wind": "5",
+                "windDirection": "NNW",
+                "Rain": 3
+            },
+            {
+                "startTime": "2026-11-12T18:00:00-08:00",
+                "Time of Day": "Thursday Night",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 26. North northwest wind around 5 mph.",
+                "Temp": 26,
+                "Wind": "5",
+                "windDirection": "NNW",
+                "Rain": 3
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Mostly Sunny then Chance Light Snow",
+                "detailedForecast": "A chance of snow after 4pm. Mostly sunny, with a high near 35. West northwest wind 5 to 10 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 3 inches possible.",
+                "Temp": 35,
+                "Wind": "5 to 10",
+                "windDirection": "WNW",
+                "Rain": 36
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 25. West wind 5 to 15 mph. Chance of precipitation is 40%. New snow accumulation of 3 to 5 inches possible.",
+                "Temp": 25,
+                "Wind": "5 to 15",
+                "windDirection": "W",
+                "Rain": 39
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Slight Chance Light Snow then Mostly Sunny",
+                "detailedForecast": "A slight chance of snow before 10am. Mostly sunny, with a high near 35. West southwest wind 5 to 10 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+                "Temp": 35,
+                "Wind": "5 to 10",
+                "windDirection": "WSW",
+                "Rain": 17
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Partly Cloudy then Slight Chance Light Snow",
+                "detailedForecast": "A slight chance of snow after 4am. Partly cloudy, with a low around 24. West southwest wind 0 to 10 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+                "Temp": 24,
+                "Wind": "0 to 10",
+                "windDirection": "WSW",
+                "Rain": 19
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Partly sunny, with a high near 33. West southwest wind 5 to 10 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
+                "Temp": 33,
+                "Wind": "5 to 10",
+                "windDirection": "WSW",
+                "Rain": 43
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 22. West southwest wind 0 to 5 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
+                "Temp": 22,
+                "Wind": "0 to 5",
+                "windDirection": "WSW",
+                "Rain": 54
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83d\udd25 Sleeping Pad with R-value > 4",
             "\ud83e\udde4 Insulated Gloves & Beanie",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag"
+            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": [
-            "Freezing conditions expected! Bring extra fuel."
+            "Freezing conditions expected! Bring extra fuel.",
+            "Heavy rain forecast. Ensure tent footprint is tucked under tent."
         ]
     },
     "Yosemite National Park": {
@@ -1239,156 +1247,157 @@
         "longitude": -119.5383,
         "forecast": [
             {
-                "startTime": "2026-11-02T10:00:00-08:00",
+                "startTime": "2026-11-09T11:00:00-08:00",
                 "Time of Day": "Today",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny. High near 46, with temperatures falling to around 37 in the afternoon. South southwest wind around 0 mph.",
-                "Temp": 46,
-                "Wind": "0",
-                "windDirection": "",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-02T18:00:00-08:00",
-                "Time of Day": "Tonight",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 29. Wind chill values as low as 22. South southeast wind 0 to 5 mph.",
-                "Temp": 29,
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny. High near 50, with temperatures falling to around 40 in the afternoon. West wind 0 to 5 mph.",
+                "Temp": 50,
                 "Wind": "0 to 5",
-                "windDirection": "SSE",
-                "Rain": 2
-            },
-            {
-                "startTime": "2026-11-03T06:00:00-08:00",
-                "Time of Day": "Tuesday",
-                "shortForecast": "Chance Light Snow",
-                "detailedForecast": "A chance of snow after 10am. Mostly sunny. High near 39, with temperatures falling to around 31 in the afternoon. Wind chill values as low as 21. South southwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 30%.",
-                "Temp": 39,
-                "Wind": "5 to 10",
-                "windDirection": "SSW",
-                "Rain": 26
-            },
-            {
-                "startTime": "2026-11-03T18:00:00-08:00",
-                "Time of Day": "Tuesday Night",
-                "shortForecast": "Slight Chance Light Snow then Partly Cloudy",
-                "detailedForecast": "A slight chance of snow before 10pm. Partly cloudy, with a low around 21. Wind chill values as low as 14. East southeast wind around 5 mph. Chance of precipitation is 20%.",
-                "Temp": 21,
-                "Wind": "5",
-                "windDirection": "ESE",
-                "Rain": 22
-            },
-            {
-                "startTime": "2026-11-04T06:00:00-08:00",
-                "Time of Day": "Wednesday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 41. North northeast wind 0 to 10 mph.",
-                "Temp": 41,
-                "Wind": "0 to 10",
-                "windDirection": "NNE",
+                "windDirection": "W",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-04T18:00:00-08:00",
+                "startTime": "2026-11-09T18:00:00-08:00",
+                "Time of Day": "Tonight",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy. Low around 31, with temperatures rising to around 33 overnight. Wind chill values as low as 27. Northeast wind 0 to 5 mph.",
+                "Temp": 31,
+                "Wind": "0 to 5",
+                "windDirection": "NE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-10T06:00:00-08:00",
+                "Time of Day": "Tuesday",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny. High near 54, with temperatures falling to around 43 in the afternoon. East wind 0 to 10 mph, with gusts as high as 20 mph.",
+                "Temp": 54,
+                "Wind": "0 to 10",
+                "windDirection": "E",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-10T18:00:00-08:00",
+                "Time of Day": "Tuesday Night",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 34. Wind chill values as low as 30. East northeast wind 0 to 10 mph, with gusts as high as 25 mph.",
+                "Temp": 34,
+                "Wind": "0 to 10",
+                "windDirection": "ENE",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T06:00:00-08:00",
+                "Time of Day": "Veterans Day",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 54. West northwest wind 0 to 5 mph.",
+                "Temp": 54,
+                "Wind": "0 to 5",
+                "windDirection": "WNW",
+                "Rain": 0
+            },
+            {
+                "startTime": "2026-11-11T18:00:00-08:00",
                 "Time of Day": "Wednesday Night",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 25. Northeast wind 0 to 10 mph, with gusts as high as 20 mph.",
-                "Temp": 25,
-                "Wind": "0 to 10",
+                "detailedForecast": "Mostly clear, with a low around 31. Northeast wind 0 to 5 mph.",
+                "Temp": 31,
+                "Wind": "0 to 5",
                 "windDirection": "NE",
                 "Rain": 0
             },
             {
-                "startTime": "2026-11-05T06:00:00-08:00",
+                "startTime": "2026-11-12T06:00:00-08:00",
                 "Time of Day": "Thursday",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 45. North northeast wind 0 to 5 mph.",
-                "Temp": 45,
+                "detailedForecast": "Sunny, with a high near 48. West northwest wind 0 to 5 mph.",
+                "Temp": 48,
                 "Wind": "0 to 5",
-                "windDirection": "NNE",
-                "Rain": 0
+                "windDirection": "WNW",
+                "Rain": 3
             },
             {
-                "startTime": "2026-11-05T18:00:00-08:00",
+                "startTime": "2026-11-12T18:00:00-08:00",
                 "Time of Day": "Thursday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 27. Northeast wind 0 to 15 mph, with gusts as high as 25 mph.",
-                "Temp": 27,
-                "Wind": "0 to 15",
-                "windDirection": "NE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T06:00:00-08:00",
-                "Time of Day": "Friday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 49. North wind 0 to 10 mph, with gusts as high as 20 mph.",
-                "Temp": 49,
-                "Wind": "0 to 10",
-                "windDirection": "N",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-06T18:00:00-08:00",
-                "Time of Day": "Friday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 32. Northeast wind 0 to 20 mph, with gusts as high as 40 mph.",
-                "Temp": 32,
-                "Wind": "0 to 20",
-                "windDirection": "NE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T06:00:00-08:00",
-                "Time of Day": "Saturday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 53. North northeast wind 0 to 10 mph, with gusts as high as 25 mph.",
-                "Temp": 53,
-                "Wind": "0 to 10",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-07T18:00:00-08:00",
-                "Time of Day": "Saturday Night",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 33. North northeast wind 0 to 5 mph.",
-                "Temp": 33,
-                "Wind": "0 to 5",
-                "windDirection": "NNE",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T06:00:00-08:00",
-                "Time of Day": "Sunday",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 52. North northwest wind around 0 mph.",
-                "Temp": 52,
-                "Wind": "0",
-                "windDirection": "",
-                "Rain": 0
-            },
-            {
-                "startTime": "2026-11-08T18:00:00-08:00",
-                "Time of Day": "Sunday Night",
                 "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 33. North northeast wind 0 to 5 mph.",
-                "Temp": 33,
-                "Wind": "0 to 5",
-                "windDirection": "NNE",
-                "Rain": 1
+                "detailedForecast": "Partly cloudy, with a low around 29. East wind 0 to 10 mph, with gusts as high as 20 mph.",
+                "Temp": 29,
+                "Wind": "0 to 10",
+                "windDirection": "E",
+                "Rain": 11
+            },
+            {
+                "startTime": "2026-11-13T06:00:00-08:00",
+                "Time of Day": "Friday",
+                "shortForecast": "Chance Snow",
+                "detailedForecast": "A chance of snow after 10am. Mostly sunny, with a high near 39. South southeast wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 50%. New snow accumulation of 3 to 5 inches possible.",
+                "Temp": 39,
+                "Wind": "5 to 10",
+                "windDirection": "SSE",
+                "Rain": 47
+            },
+            {
+                "startTime": "2026-11-13T18:00:00-08:00",
+                "Time of Day": "Friday Night",
+                "shortForecast": "Chance Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 27. South southwest wind 10 to 20 mph, with gusts as high as 40 mph. Chance of precipitation is 50%. New snow accumulation of 4 to 8 inches possible.",
+                "Temp": 27,
+                "Wind": "10 to 20",
+                "windDirection": "SSW",
+                "Rain": 49
+            },
+            {
+                "startTime": "2026-11-14T06:00:00-08:00",
+                "Time of Day": "Saturday",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly sunny, with a high near 38. South southwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
+                "Temp": 38,
+                "Wind": "5 to 10",
+                "windDirection": "SSW",
+                "Rain": 28
+            },
+            {
+                "startTime": "2026-11-14T18:00:00-08:00",
+                "Time of Day": "Saturday Night",
+                "shortForecast": "Chance Light Snow",
+                "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 25. South southwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 30%. New snow accumulation of 3 to 5 inches possible.",
+                "Temp": 25,
+                "Wind": "5 to 10",
+                "windDirection": "SSW",
+                "Rain": 30
+            },
+            {
+                "startTime": "2026-11-15T06:00:00-08:00",
+                "Time of Day": "Sunday",
+                "shortForecast": "Snow",
+                "detailedForecast": "Snow. Mostly cloudy, with a high near 35. South southwest wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New snow accumulation of 5 to 9 inches possible.",
+                "Temp": 35,
+                "Wind": "5 to 10",
+                "windDirection": "SSW",
+                "Rain": 77
+            },
+            {
+                "startTime": "2026-11-15T18:00:00-08:00",
+                "Time of Day": "Sunday Night",
+                "shortForecast": "Snow",
+                "detailedForecast": "Snow. Mostly cloudy, with a low around 23. Southwest wind around 5 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New snow accumulation of 7 to 11 inches possible.",
+                "Temp": 23,
+                "Wind": "5",
+                "windDirection": "SW",
+                "Rain": 77
             }
         ],
         "recommended_gear": [
-            "\ud83c\udf92 Pack Rain Cover",
             "\u2614 Waterproof Rainfly",
             "\ud83d\udd25 Sleeping Pad with R-value > 4",
             "\ud83e\udde4 Insulated Gloves & Beanie",
             "\ud83e\udd7e Waterproof Hiking Boots",
-            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag"
+            "\u2744\ufe0f 0\u00b0F Rated Sleeping Bag",
+            "\ud83c\udf92 Pack Rain Cover"
         ],
         "warnings": [
-            "Freezing conditions expected! Bring extra fuel."
+            "Freezing conditions expected! Bring extra fuel.",
+            "Heavy rain forecast. Ensure tent footprint is tucked under tent."
         ]
     }
 }
